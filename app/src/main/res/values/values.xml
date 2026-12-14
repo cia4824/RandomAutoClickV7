@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Random Auto Clicker</string>
+    <string name="accessibility_service_description">Cho phep Random Auto Clicker cham ngau nhien va chay macro trinh tu tren man hinh.</string>
+
+    <style name="Theme.RandomAutoClicker" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorPrimaryDark">#F8FAFC</item>
+        <item name="colorAccent">#2563EB</item>
+        <item name="android:windowBackground">#F8FAFC</item>
+        <item name="android:statusBarColor">#F8FAFC</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
